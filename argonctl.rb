@@ -19,10 +19,12 @@ class Argonctl < Formula
       system "go", "build", *std_go_args(ldflags:, output: bin/"argon")
     end
     bin.install_symlink "argon" => "argonctl"
+    generate_completions_from_executable(bin/"argon", "completion")
   end
 
   test do
     assert_match "argon version #{version}", shell_output("#{bin}/argon --version")
     assert_match "argon version #{version}", shell_output("#{bin}/argonctl --version")
+    assert_path_exists bash_completion/"argon"
   end
 end
