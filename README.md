@@ -7,7 +7,7 @@ brew install argon-lab/tap/argonctl
 argon --version
 ```
 
-This installs `argon` (and an `argonctl` alias) built from source with Go, on macOS or Linux. To upgrade: `brew upgrade argonctl`.
+This installs `argon` (and an `argonctl` alias) built from source with Go, along with bash, zsh and fish completions for `argon`, on macOS or Linux. To upgrade: `brew upgrade argonctl`.
 
 Argon needs MongoDB running as a replica set; a one-node replica set is fine. See the [quick start](https://github.com/argon-lab/argon/blob/master/docs/QUICK_START.md) or [argonlabs.tech/cli](https://argonlabs.tech/cli). Other ways to install: `npm install -g argonctl --allow-scripts=argonctl`.
 
