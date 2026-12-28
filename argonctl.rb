@@ -1,8 +1,8 @@
 class Argonctl < Formula
   desc "MongoDB sandboxes for AI agents: branch, review, merge and undo your data"
   homepage "https://github.com/argon-lab/argon"
-  url "https://github.com/argon-lab/argon/archive/refs/tags/v2.13.3.tar.gz"
-  sha256 "283c17b92d28f57d50134fda66d28bb31387500960c2cbd9148848fb2e8e95b6"
+  url "https://github.com/argon-lab/argon/archive/refs/tags/v2.14.0.tar.gz"
+  sha256 "b4ec290be120c817b76f94bbbda40dac0d37a74801a454421f551f890a6f4b8f"
   license "MIT"
   head "https://github.com/argon-lab/argon.git", branch: "master"
 
